@@ -1,8 +1,8 @@
 # Sunset Coast Grand Prix
 
-[![Make the best racing game](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![Leaderboard](https://make.fun/badge/best-racing-game-20261202-2000/leaderboard.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![Entries](https://make.fun/badge/best-racing-game-20261202-2000/entries.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/ichwann12/u-keen-lynx-72-best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/ichwann12/u-keen-lynx-72-best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A complete top-down arcade racer for the [best racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000): 3 laps of a coastal circuit against five AI rivals, with a car picker, countdown lights, drift smoke, skid marks, a live minimap, lap times and a results table. Everything is drawn in vector on canvas — no image or audio assets, no network requests; the engine hum and skid hiss are synthesised live with WebAudio.
 
